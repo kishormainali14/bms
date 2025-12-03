@@ -1,0 +1,66 @@
+## Ignore build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Ignore .NET Core build outputs
+out/
+
+## Ignore package directories
+packages/
+*.nupkg
+*.snupkg
+
+# If you use NuGet package restore, ignore /packages folder except build/
+!packages/build/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio files
+.vs/
+*.vscode/
+
+## Backup and cache files
+*_i.c
+*_p.c
+*.cache
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+
+## Resharper / Rider / JetBrains
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+## Ignore test results
+TestResult*/
+TestResults/
+*.coverage
+*.coveragexml
+
+## Ignore publish outputs
+publish/
+*.pubxml
+*.pubxml.user
+
+## Ignore temporary files
+*.tmp
+*.temp
+*.bak
+
+## Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+## Ignore build artifacts
+*.exe
+*.dll
+*.pdb
+
+
